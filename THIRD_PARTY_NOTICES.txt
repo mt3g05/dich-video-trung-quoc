@@ -1,0 +1,16 @@
+Công cụ mã nguồn mở mà pipeline.py gọi tới. Gói này KHÔNG chứa mã của các công cụ đó; bạn tự cài bằng pip và tải ffmpeg.
+Phiên bản dưới đây là bản đã chạy thử ngày 01/12/2026. Giấy phép lấy từ thông tin gói trên PyPI.
+
+- yt-dlp 2026.11.23        https://github.com/yt-dlp/yt-dlp                Unlicense
+- faster-whisper 1.2.1     https://github.com/SYSTRAN/faster-whisper       MIT (tác giả Guillaume Klein, SYSTRAN)
+- CTranslate2 4.8.5        https://github.com/OpenNMT/CTranslate2          MIT
+- Model Whisper "small"    https://github.com/openai/whisper               MIT (OpenAI)
+- VieNeu-TTS (vieneu 3.8.6) https://github.com/pnnbao97/VieNeu-TTS         Apache-2.0 theo PyPI. Model giọng có thể có điều khoản riêng:
+                                                                            đọc trang VieNeu-TTS trước khi dùng cho mục đích thương mại.
+- OpenCV (opencv-python 5.0.0.93) https://github.com/opencv/opencv-python  Apache-2.0
+- NumPy 2.5.4              https://numpy.org                               BSD-3-Clause
+- python-soundfile 0.14.0  https://github.com/bastibe/python-soundfile     BSD-3-Clause
+- FFmpeg                   https://ffmpeg.org                              LGPL-2.1 hoặc GPL tùy bản build bạn tải
+
+Tùy chọn, chưa dùng trong pipeline.py:
+- video-subtitle-remover   https://github.com/YaoFANGUK/video-subtitle-remover   (xem giấy phép trên trang repo)

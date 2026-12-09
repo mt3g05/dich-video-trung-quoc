@@ -1,0 +1,5 @@
+# Moi dong 1 link Douyin hoac 1 duong dan file mp4. Dong bat dau bang # bi bo qua.
+# Chay: python pipeline.py batch links.txt          (mac dinh dung sau buoc 5 de duyet)
+#       python pipeline.py batch links.txt --mode full
+D:\video\clip_cua_toi_1.mp4
+D:\video\clip_cua_toi_2.mp4
